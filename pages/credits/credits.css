@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.align-center {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.flex {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    width: 100%;
+}
+
+header {
+    background-color: #001B2E;
+    font-size: calc(2px + 1.5vh);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer {
+    background-color: #001B2E;
+    font-size: calc(2px + 1.2vh);
+    margin-top: auto;
+}
+
+header,
+footer {
+    padding: calc(2px + 2vh);
+    font-weight: bold;
+    color: #ADB6C4;
+}
+
+nav {
+    background-color: #294C60;
+    font-size: calc(2px + 1.75vh);
+    padding: calc(2px + 2.5vh) 0;
+    flex-shrink: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+/* nav ul li {
+    display: inline;
+    margin: 0 2%;
+    border: #526d82 4px solid;
+    border-radius: 6px;
+    padding: 0.75vh 2vw;
+    background-color: #26282b;
+} */
+
+main {
+    background-color: #294C60;
+    flex-grow: 1;
+}
+
+main h2 {
+    font-size: calc(2px + 3vh);
+    color: #ADB6C4;
+    padding: 1%;
+}
+
+main img {
+    max-width: 30%;
+    margin: auto;
+}
+
+main p {
+    font-size: calc(2px + 1.75vh);
+    color: #ADB6C4;
+    padding: 3%;
+}
+
+a {
+    color: #ADB6C4;
+    text-decoration: none;
+}
+
+/* lighter color on hover to indicate its a link */
+a:hover {
+    color: #9db2bf7c;
+}
+
+.underline-link {
+    text-decoration: underline;
+}
+
+.nav-bar {
+    font-weight: bold
+}
+
+input:focus::placeholder {
+    visibility: hidden;
+}
+
+@media screen and (min-width: 750px) {
+    .flex {
+        display: flex;
+        flex-direction: row;
+        flex-grow: 1;
+    }
+
+    .align-left {
+        text-align: left;
+    }
+
+    header {
+        background-color: #001B2E;
+    }
+
+    header p {
+        padding-left: 1.5em;
+    }
+
+    nav {
+        width: 30%;
+        border-right: 5px solid #001B2E;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2em 1em;
+    }
+
+    nav ul li {
+        display: inline;
+        border: #ADB6C4 10px groove;
+        border-radius: 30px;
+        padding: 1.5em 0;
+        margin: 2vh 1vw;
+        background-color: #001B2E;
+    }
+
+    nav ul li a {
+        display: block;
+    }
+
+    main {
+        background-color: #294C60;
+        width: 70%;
+    }
+
+    main img,
+    main h2 {
+        margin-left: 3vw;
+    }
+
+    .main-content {
+        max-width: 70%;
+        margin: 0 4vw
+    }
+
+    .main-container {
+        display: flex;
+        align-items: center;
+        margin-top: 7.5vh;
+    }
+
+    .main-img img {
+        max-width: 70%;
+    }
+
+    .center-text {
+        text-align: center;
+    }
+
+    .page-title {
+        margin-top: 1vh;
+    }
+
+    .education-text {
+        padding-left: 1vw;
+        border-left: 4px solid #ADB6C4;
+    }
+
+    .education-text p {
+        margin: 1vh 0;
+        padding: 0;
+        font-size: calc(3px + 2vh);
+    }
+}
+
+@media screen and (max-width: 750px) {
+
+    #max-750 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+    }
+
+    #horizontal-nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+
+    }
+
+    #horizontal-nav ul li {
+        display: inline-block;
+        padding: 0.5vh 1.5vw;
+        background-color: #001B2E;
+    }
+
+    #horizontal-nav ul li {
+        border-right: 2px solid #ADB6C4;
+    }
+
+    #horizontal-left-border {
+        border-left: 2px solid #ADB6C4;
+    }
+
+    .main-content {
+        max-width: 90%;
+        margin: auto;
+    }
+
+    .education-text {
+        padding-left: 1vw;
+        border-left: 4px solid #ADB6C4;
+    }
+
+    .education-text p {
+        margin: 0.5vh 1vw;
+        padding: 0;
+        text-align: left;
+    }
+
+    * {
+        overflow-x: hidden;
+    }
+}
